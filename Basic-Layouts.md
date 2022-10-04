@@ -5,6 +5,7 @@ Basic Layouts
 ## Analyseren
 
 ## Ontwerpen
+<img src="https://user-images.githubusercontent.com/43402897/193914727-c32b63c1-df1d-4c5e-be18-0a413953db63.png" width="400">
 
 ## Bouwen
 
