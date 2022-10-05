@@ -1,1 +1,1 @@
-Welcome to the the-client-layout-in-css wiki!
+Deze wiki beschrijft het werkproces gedurende de deeltaak "The client layout in CSS".
