@@ -40,6 +40,7 @@ Basic Layouts
 
 ## Ontwerpen
 <img src="https://user-images.githubusercontent.com/43402897/193915158-103a9820-3382-4ea6-b782-8c2e7ed43dce.png" width="400">
+
 ## Bouwen
 
 ## Integreren
